@@ -1,4 +1,4 @@
-<h1 align="center">Oi! Eu sou Klyfithon Paulo 👋</h1>
+<h1 align="center">Oi! Eu sou Klyfithon 👋</h1>
 
 <p align="center">
   <b>Estagiário e Desenvolvedor Full Stack</b><br>
